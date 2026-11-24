@@ -1,5 +1,7 @@
-## Final data project for COMM1280 _Data Science for Communication_ (Fall 2026)
+## How has the cost of living increased since 2000?
 
-* Replace content in this file to act as the main index page for your project 
+### Mindy Nguyen
 
-* Change the title and write an overview of your project and description of the content.
+
+* ADD AN OVERVIEW OF YOUR PROJECT HERE
+
