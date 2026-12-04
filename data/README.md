@@ -4,6 +4,11 @@
 
 
 * You should update this README file to list and describe the files.
+# - cpi.csv : CPI data from the Bureau of Labor Statistics
+# - gasprices.csv : gas price data from Energy Information Administration
+# - hpi.csv : HPI data from Federal Housing Finance Agency
+# - wageindex.csv : wage index data from Social Security Administration
+# - cleaned_usa.csv : cleaned up and merged US data
 
 
 * You can also create additional sub-folders to better organize your data.

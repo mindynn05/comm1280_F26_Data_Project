@@ -1,4 +1,4 @@
-## How has the cost of living increased since 2000?
+## How has the cost of living changed since 2000?
 ### Mindy Nguyen
 
 ## Project Presentations
