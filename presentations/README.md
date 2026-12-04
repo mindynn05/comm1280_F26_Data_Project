@@ -13,9 +13,5 @@
 
 ### Progress Update Presentation
 
-* The presentation should have 5-8 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data did you use, how did you acquire and clean it and what are its dimensions?
-  3. What analyses did you carry out?
-  4. What are your key findings so far?
-  5. Next steps before final submission.
+* Here is the [progress presentation of my project](progress_project_presentation.pdf)
+
