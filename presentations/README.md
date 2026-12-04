@@ -13,5 +13,5 @@
 
 ### Progress Update Presentation
 
-* Here is the [progress presentation of my project](progress_project_presentation.pdf)
+* Here is the [progress presentation of my project](progress_presentation.pdf)
 
