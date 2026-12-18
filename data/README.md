@@ -1,17 +1,15 @@
-## Data files for COMM1280 Final Data Project
+# Data Files
 
-* This folder should contain the data files you have used in your analysis
+## File Names and Sources
 
+### I combined several data tables associated with the cost of living into clean data sets.
 
-* You should update this README file to list and describe the files.
-# - cpi.csv : CPI data from the Bureau of Labor Statistics
-# - gasprices.csv : gas price data from Energy Information Administration
-# - hpi.csv : HPI data from Federal Housing Finance Agency
-# - wageindex.csv : wage index data from Social Security Administration
-# - cleaned_usa.csv : cleaned up and merged US data
+- cpi.csv : US CPI data from the Bureau of Labor Statistics
+- gasprices.csv : US gas price data from Energy Information Administration
+- hpi.csv : US HPI data from Federal Housing Finance Agency
+- wageindex.csv : US wage index data from Social Security Administration
+- canada_cpi.csv: CAD CPI data from the Canada Government Website
+- canada_gas.csv: CAD gas data from the Canada Government Website
+- cleaned_usa.csv : cleaned up and merged US data
+- cleaned_canada.csv : cleaned up and merged CAD data
 
-
-* You can also create additional sub-folders to better organize your data.
-    * For example, you could have a folder called `raw` or `orig` to contain the original data files you downloaded and then a folder called `final` or `clean` that contains versions of these data sheets that you have worked with to clean up missing data, to subset or merge etc.
-    
-    

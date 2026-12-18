@@ -1,9 +1,29 @@
-## Data analysis notebooks for COMM1280 Final Data Project
+# Data Analysis and Cleanup
 
-* This folder should contain the a series of Jupyter notebooks you create to do the data analysis.
+## How I cleaned the raw data
 
-* Update this `README.md` file to document the notebooks and give a short description of what each one does.
+## datacleanup
 
-# datacleanup: taking all of the raw US data and cleaning it up through merging and aggregation
+- imports raw CPI, HPI, Gas Prices, and Wage Index data
+- begins to take dates and aggregate them into years
+- for data not originally by years, combines all matching years and takes the average value
+- merges every data set into one clean data set
+- creates a csv file to be used in analysis
 
-# dataanalysis: taking the clean data and making plots out of it to analyze the trends
+## dataanalysis
+
+- imports clean data set
+- creates graphs for each cost of living indicator
+
+## canadacleanup
+
+- imports raw CPI and Gas Prices from Canada
+- drops any unecessary columns and rows
+- renames columns to be more clear
+- merges both data sets into one
+- creates a csv file to be used in analysis
+
+## canadaanalysis
+
+- imports clean data set
+- creates graphs for each cost of living indicator
