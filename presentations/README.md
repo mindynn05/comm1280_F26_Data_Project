@@ -15,5 +15,3 @@
 ### Final Presentation
 
 * This is the [final presentation of my project](final_presentation.pdf)
-
-* Here is the [progress presentation of my project](progress_presentation.pdf)
